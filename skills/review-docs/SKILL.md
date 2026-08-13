@@ -1,6 +1,6 @@
 ---
-name: review
-description: Edit, review, and improve existing long-form prose — drafts, blog posts, articles, essays, and any substantial written content. Use when the user mentions "edit this," "review my draft," "proofread," "polish this," "make this better," "this reads awkwardly," "clean up this text," "too wordy," "tighten this up," "content audit," or asks for feedback on existing writing. Use this when the user already has text and wants it improved or refreshed rather than written from scratch. For writing new content, use the writing skill.
+name: review-docs
+description: Edit, review, and improve existing long-form prose — drafts, blog posts, articles, essays, and any substantial written content. Use when the user mentions "edit this," "review my draft," "proofread," "polish this," "make this better," "this reads awkwardly," "clean up this text," "too wordy," "tighten this up," "content audit," or asks for feedback on existing writing. Use this when the user already has text and wants it improved or refreshed rather than written from scratch. For writing new content, use the write-docs skill.
 ---
 
 # Prose Review — The Seven Sweeps

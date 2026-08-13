@@ -1,6 +1,6 @@
 ---
-name: interactive-writing
-description: Interactive long-form drafting — co-write an article with the user, block by block. Three phases — Explore (mine raw fragments from the user's head, no structure), Shape (grow the article paragraph by paragraph with the user picking each next move), and Beats (a choose-your-own-adventure variant where the user picks among candidate next beats). Use when the user wants to draft something together interactively, has raw material or half-formed ideas to turn into an article, or asks to "work through it with me," "draft this together," or "write this with me piece by piece." Not for one-shot drafts — use the writing skill for that.
+name: write-interactive
+description: Interactive long-form drafting — co-write an article with the user, block by block. Three phases — Explore (mine raw fragments from the user's head, no structure), Shape (grow the article paragraph by paragraph with the user picking each next move), and Beats (a choose-your-own-adventure variant where the user picks among candidate next beats). Use when the user wants to draft something together interactively, has raw material or half-formed ideas to turn into an article, or asks to "work through it with me," "draft this together," or "write this with me piece by piece." Not for one-shot drafts — use the write-docs skill for that.
 ---
 
 # Interactive Writing
@@ -215,8 +215,8 @@ The article ends when the journey is complete — not when the pile is empty. Mo
 
 ## Pairing with the other skills
 
-- After the draft is done, run the `review` skill's Seven Sweeps as the editing pass.
-- For a one-shot draft without the interactive session, use the `writing` skill instead.
+- After the draft is done, run the `review-docs` skill's Seven Sweeps as the editing pass.
+- For a one-shot draft without the interactive session, use the `write-docs` skill instead.
 
 ---
 

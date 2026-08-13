@@ -1,5 +1,5 @@
 ---
-name: writing
+name: write-docs
 description: Write, review, and improve long-form technical prose — blog posts, technical articles, engineering deep-dives, product announcements, postmortems, tutorials, and developer-facing content. Use this skill whenever someone asks to write a blog post, draft a technical article, review blog content, improve a draft, write an announcement post, create an engineering deep-dive, or produce any written content for a technical audience. Also trigger when the user mentions "blog post," "blog draft," "write-up," "announcement post," "engineering post," "deep dive," "postmortem," or asks for help with technical writing. Even if the user just says "help me write about [feature/topic]" — if it sounds like it could become a technical blog post, use this skill.
 ---
 
